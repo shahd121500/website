@@ -1,0 +1,86 @@
+.courses {
+  text-align: center;
+
+  padding: 70px ;
+  background-color: whitesmoke;
+}
+
+.courses .section-header h2 {
+  font-size: 35px;
+  margin: 15px 0;
+  color: #1d1c1c;
+}
+
+.courses .section-header p {
+  font-size: 1.2rem;
+  color: #666;
+}
+.text-primary{
+  color: #007bff !important;
+  font-weight: 600;
+}
+.courses .course-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  padding: 50px 0;
+  margin: 20px 0;
+  gap: 30px;
+  background-color: #f9f9f9;
+}
+.courses .course{
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.courses .course:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+.courses .course-icon{
+  background: url('./download.webp') no-repeat center;
+  background-size: cover;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.courses .course h3{
+  font-size: 1.5rem;
+  margin: 15px 0;
+  color: #333;
+}
+.courses .course .course-price{
+  font-size: 1.2rem;
+  color: #28a745;
+  font-weight: bold;
+  text-decoration: line-through;
+}
+.courses .course .course-sale-price{
+  font-size: 1.2rem;
+  color: #dc3545;
+ 
+  margin-left: 10px;
+}
+.courses .course p{
+  font-size: 1rem;
+  color: #555;
+  margin: 15px 0;
+}
+.courses .course .course-button{
+  background-color: #007bff;
+  display: flex;
+align-items: center;
+  color: #fff;
+  border: none;
+  outline: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.courses .course button:hover{
+  background-color: #0056b3;
+}

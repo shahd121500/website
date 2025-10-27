@@ -1,0 +1,49 @@
+#header{
+    background-color: rgba(2, 2, 78, 0.808);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+ height: 80px;
+}
+
+.navbar a {
+  color: white;
+  font-size: 14px;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s;
+   
+}
+.navbar li a:hover {
+  color:rgb(211, 14, 14);
+ 
+}
+.navbar .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+.navbar ul {
+  display: flex;
+  gap: 10px;
+}
+.account {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.account .join {
+  background-color: rgb(85, 85, 240);
+  border-radius: 7px;
+  transition: background-color 0.2s;
+}
+.account .join:hover {
+  background-color: rgb(26, 26, 83);
+}
+.account .join svg {
+    font-size: 12px;
+    margin-left: 5px;
+    vertical-align: middle;
+}

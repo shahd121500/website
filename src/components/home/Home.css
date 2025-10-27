@@ -1,0 +1,72 @@
+ .home {
+  padding-bottom: 80px; /* أو أي رقم يناسبك */
+}
+section.home {
+        background-color: rgba(2, 2, 78, 0.808);
+    
+}
+.home-info {
+  text-align: center;
+  color: white;
+  max-width: 450px;
+  margin: 0 auto;
+  font-size: 19px;
+}
+.home-info span {
+  color: rgb(211, 14, 14);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.home-info h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: rgb(253, 233, 236);
+}
+.home-info p {
+  margin-bottom: 30px;
+    line-height: 1.6;
+}
+.home-info .btn {
+  background-color: rgb(85, 85, 240);
+  color: white;
+  margin: 7px;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+.home-info .btn:hover {
+  background-color: rgb(26, 26, 83);
+}
+  .card-container {
+     margin-top: 50px;
+  padding-bottom: 80px;  /* ده اللي هيحل المشكلة */
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    flex: 1 1 calc(33% - 20px);
+    box-sizing: border-box;
+}
+.card h3{
+    color: black;
+    margin-bottom: 10px;
+}
+.card-icon{
+    background-color: #f8d7da;     
+  padding: 10px;
+  border-radius: 20%;            
+  display: inline-block;         
+  font-size: 24px;              
+  color: #ac7878; 
+}
+.card p{
+    color: #333;
+    line-height: 1.4;
+}

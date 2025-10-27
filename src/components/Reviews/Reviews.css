@@ -1,0 +1,56 @@
+.reviews {
+  text-align: center;
+  padding: 50px 0;
+  background: whitesmoke;
+}
+.container-reviews{
+padding: 50px 0;
+}
+.ratings{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+    gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.rating {
+  background: #fff;
+  border: 1px solid rgba(19, 19, 194, 0.808);;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+   transition: transform 0.3s ease, box-shadow 0.5s ease;
+}
+
+.rating:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.stars {
+  font-size: 1.5rem;
+  color: #f39c12;
+}
+
+.ratings .rating img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.description {
+  font-size:17px;
+  color: #666;
+}
+
+.name {
+  font-weight: bold;
+}
+
+.job {
+  font-size:20px;
+  color: #999;
+}
